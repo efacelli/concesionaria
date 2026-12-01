@@ -607,6 +607,33 @@ export const vehicles = [
     isFeatured: false,
     createdAt: "2026-11-20",
   },
+  {
+    id: 29,
+    slug: "vw-amarok-unlimited-0km-gris",
+    brand: "Volkswagen",
+    model: "Amarok Unlimited V6 4x4",
+    year: 2026,
+    price: 0,
+    mileage: 0,
+    color: "Gris",
+    fuel: "Diésel",
+    transmission: "Automática",
+    engine: "3.0 V6 TDI",
+    traction: "4x4",
+    type: "Camioneta",
+    description:
+      "Volkswagen Amarok Unlimited V6 4Motion 0km, automática. Cabina doble gris con detalles en negro, motor 3.0 V6 TDI, llantas de aleación negras y estribos laterales. Garantía de fábrica y entrega inmediata en AUTOLISTO.",
+    features: ["Motor 3.0 V6 TDI", "Tracción integral 4Motion", "Caja automática", "Faros delanteros LED", "Llantas de aleación negras", "Estribos laterales", "Barra deportiva negra", "Cobertor de caja"],
+    images: [
+      "/vehiculos/vw-amarok-unlimited-0km-gris.jpeg",
+      "/vehiculos/vw-amarok-unlimited-0km-gris-2.jpeg",
+      "/vehiculos/vw-amarok-unlimited-0km-gris-3.jpeg",
+      "/vehiculos/vw-amarok-unlimited-0km-gris-4.jpeg",
+    ],
+    status: "available",
+    isFeatured: false,
+    createdAt: "2026-12-01",
+  },
 ]
 
 export default vehicles
