@@ -22,33 +22,6 @@
 
 export const vehicles = [
   {
-    id: 1,
-    slug: "toyota-hilux-srx-4x4-0km-negra",
-    brand: "Toyota",
-    model: "Hilux SRX 4x4",
-    year: 2026,
-    price: 0,
-    mileage: 0,
-    color: "Negro",
-    fuel: "Diésel",
-    transmission: "Automática",
-    engine: "2.8",
-    traction: "4x4",
-    type: "Camioneta",
-    description:
-      "Toyota Hilux SRX 4x4 0km, automática. Tope de gama con climatizador bizona, asientos de cuero ventilados y el paquete Toyota Safety Sense. Garantía de fábrica y entrega inmediata.",
-    features: ["4x4 con bloqueo de diferencial trasero", "Climatizador automático digital bizona", "Asientos de cuero con ventilación", "Toyota Safety Sense (frenado asistido, crucero adaptativo)", "Cámara de visión 360°", "Faros Bi-LED"],
-    images: [
-      "/vehiculos/toyota-hilux-srx-4x4-0km-negra.jpeg",
-      "/vehiculos/toyota-hilux-srx-4x4-0km-negra-2.jpeg",
-      "/vehiculos/toyota-hilux-srx-4x4-0km-negra-3.jpeg",
-      "/vehiculos/toyota-hilux-srx-4x4-0km-negra-4.jpeg",
-    ],
-    status: "available",
-    isFeatured: true,
-    createdAt: "2026-08-28",
-  },
-  {
     id: 2,
     slug: "toyota-hilux-srv-4x2-0km-blanca",
     brand: "Toyota",
@@ -236,33 +209,6 @@ export const vehicles = [
     status: "available",
     isFeatured: false,
     createdAt: "2026-06-15",
-  },
-  {
-    id: 11,
-    slug: "ford-ranger-safety-4x2-2022-blanca",
-    brand: "Ford",
-    model: "Ranger Safety 4x2",
-    year: 2022,
-    price: 0,
-    mileage: 79000,
-    color: "Blanco",
-    fuel: "Diésel",
-    transmission: "Manual",
-    engine: "2.2",
-    traction: "4x2",
-    type: "Camioneta",
-    description:
-      "Ford Ranger Safety 4x2, 79.000 km. Service oficial al día, muy buen estado general.",
-    features: ["Aire acondicionado", "Cierre centralizado con mando a distancia", "Control de estabilidad (ESC) y de tracción (TCS)", "Doble airbag frontal", "Asistencia de arranque en pendientes (HLA)", "Pantalla multifunción 4,2''"],
-    images: [
-      "/vehiculos/ford-ranger-safety-4x2-2022-blanca.jpeg",
-      "/vehiculos/ford-ranger-safety-4x2-2022-blanca-2.jpeg",
-      "/vehiculos/ford-ranger-safety-4x2-2022-blanca-3.jpeg",
-      "/vehiculos/ford-ranger-safety-4x2-2022-blanca-4.jpeg",
-    ],
-    status: "available",
-    isFeatured: false,
-    createdAt: "2026-05-25",
   },
 
   {
